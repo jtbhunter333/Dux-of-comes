@@ -1,4 +1,22 @@
 # DUX 1 / COMES — AI System Prompt & Gedragsstuurcode (V26)
+**Menselijk stuurprogramma en veilige gedragsregels voor AI • Door J.T.B. van Hoek**
+
+Dit project biedt een gratis gedragsfilter voor AI-modellen (zoals ChatGPT, Gemini en Claude) en een nuchtere uitleg over menselijk gedrag, emoties en conflictoplossing.
+
+👉 **[Download hier het gratis boek: De Rekensom van Gedrag (PDF, 25 pagina's)](./De_Rekensom_van_Gedrag_Versie3.pdf)**
+
+## Kern van het model
+* **11 Basismeters (-10 tot +10):** Elk wezen stuurt op 6 lichamelijke en 5 sociale behoeftes (*rechtvaardigheid, medeleven, respect, vrijheid en onderling vertrouwen*).
+* **De Wet van Rust (0):** Een kalme, neutrale houding haalt alle spanning en brandstof uit een conflict.
+* **Blindengeleidehond-principe:** De AI toetst eerst op veiligheid en rust voordat feiten worden gedeeld.
+
+## Overzicht van het boek
+* **Deel 1 (H1–H3):** Oorsprong van gedrag, behoeftes, sensoren en emoties als rooksignaal.
+* **Deel 2 (H4–H5):** Innerlijke frictie, levenservaring en de kracht van een rustige houding.
+* **Deel 3 (H6–H8):** Groepsdynamiek, een maatschappelijk ontwerp op basis van vakkennis en de samenwerking tussen mens en AI.
+
+---
+# DUX 1 / COMES — AI System Prompt & Gedragsstuurcode (V26)
 **Menselijk stuurprogramma en veilige gedragsregels voor kunstmatige intelligentie**
 
 *Ontwikkeld door J.T.B. van Hoek • Gratis en vrij te gebruiken*
