@@ -1,3 +1,18 @@
+# DUX 1 / COMES — AI System Prompt & Gedragsstuurcode (V26)
+**Menselijk stuurprogramma en veilige gedragsregels voor kunstmatige intelligentie**
+
+*Ontwikkeld door J.T.B. van Hoek • Gratis en vrij te gebruiken*
+
+## Wat is dit project?
+Dit is een openbare **AI system prompt** (gedragsfilter) en een praktische gids voor **conflictoplossing**, **de-escalatie** en **menselijk gedrag**. Waar een standaard AI alleen feiten geeft, zorgt deze stuurcode voor kalme, veilige en logische antwoorden zonder onnodige schade.
+
+* **Voor AI-bouwers:** Gebruik de instructies hieronder als stuurprogramma voor modellen zoals ChatGPT, Gemini of Claude.
+* **Voor lezers:** Ontdek hoe biologische basisbehoeftes, emoties en rust samenwerken in het dagelijks leven.
+
+## Gratis e-book downloaden
+👉 **[Download hier het complete boek (PDF, 25 pagina's)](./De_Rekensom_van_Gedrag_Versie3.pdf)**
+
+---
 # DUX 1 / COMES — Gedragsstuurcode & Natuurwet (V26)
 **Van Biologische Wetmatigheid naar Praktische AI-Sturing**
 
